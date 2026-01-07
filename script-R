@@ -1,0 +1,3179 @@
+library(dplyr)
+library(rvest)
+
+# 1 Mignon 
+
+url1 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mignon-coto-x-kg/_/A-00044672-00044672-200"
+url1
+pag1=read_html(url1)
+
+n1 = pag1 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+n1
+
+p1 = pag1 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p1l <- regmatches(p1, regexpr("\\$[0-9,.]+", p1))
+
+p1l
+
+# 2 Pan Blanco BIMBO 550g
+
+url2 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pan-blanco-bimbo-550g/_/A-00561234-00561234-200"
+
+pag2=read_html(url2)
+
+n2 = pag2 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+n2
+
+p2 = pag2 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p2l <- regmatches(p2, regexpr("\\$[0-9,.]+", p2))
+
+p2l
+
+# 3 Galletitas Dulces Avena Con Chip GRANIX 255g
+
+url3 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-galletitas-dulces-avena-con-chip-granix-255g/_/A-00202795-00202795-200"
+url3
+pag3=read_html(url3)
+
+n3 = pag3 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+n3
+
+p3 = pag3 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p3l <- regmatches(p3, regexpr("\\$[0-9,.]+", p3))
+
+p3l
+
+
+# 4 Galletitas Crackers Familiar Traviata 540g
+
+
+url4 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-galletitas-crackers-familiar-traviata-540g/_/A-00580772-00580772-200"
+
+pag4=read_html(url4)
+
+n4 = pag4 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p4 = pag4 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p4l <- regmatches(p4, regexpr("\\$[0-9,.]+", p4))
+
+n4
+p4l
+
+
+# 5 Harina De Trigo PUREZA 0000 Paquete 1 Kg
+
+
+url5 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-harina-de-trigo-pureza-0000-paquete-1-kg/_/A-00253696-00253696-200"
+
+pag5=read_html(url5)
+
+n5 = pag5 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p5 = pag5 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p5l <- regmatches(p5, regexpr("\\$[0-9,.]+", p5))
+
+n5
+p5l
+
+# 6 Arroz 00000 Ala Dorado 1kg
+
+
+
+url6 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arroz-00000-ala-dorado-1kg/_/A-00008740-00008740-200"
+
+pag6=read_html(url6)
+
+n6 = pag6 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p6 = pag6 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p6l <- regmatches(p6, regexpr("\\$[0-9,.]+", p6))
+
+n6
+p6l
+
+# 7 Fideos Tallarin N5 Lucchetti 500g
+
+url7 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-tallarin-n5-lucchetti-500g/_/A-00572005-00572005-200"
+
+pag7=read_html(url7)
+
+n7 = pag7 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p7 = pag7 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p7l <- regmatches(p7, regexpr("\\$[0-9,.]+", p7))
+
+n7
+p7l
+
+# 8 Asado Del Medio Estancias Coto X KG
+
+url8 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-asado-del-medio-estancias-coto-x-kg/_/A-00047979-00047979-200"
+
+pag8=read_html(url8)
+
+n8 = pag8 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p8 = pag8 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p8l <- regmatches(p8, regexpr("\\$[0-9,.]+", p8))
+
+n8
+p8l
+
+
+# 9 Picada Desgrasada Estancias Coto X KG
+
+
+url9 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-picada-desgrasada-estancias-coto-x-kg/_/A-00048124-00048124-200"
+
+pag9=read_html(url9)
+
+n9 = pag9 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p9 = pag9 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p9l <- regmatches(p9, regexpr("\\$[0-9,.]+", p9))
+
+n9
+p9l
+
+
+# 10 Paleta Del Centro Estancias Coto X KG
+
+
+url10 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-paleta-del-centro-estancias-coto-x-kg/_/A-00047984-00047984-200"
+
+pag10=read_html(url10)
+
+n10 = pag10 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p10 = pag10 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p10l <- regmatches(p10, regexpr("\\$[0-9,.]+", p10))
+
+n10
+p10l
+
+
+# 11 Cuadril Selección X KG
+
+
+url11 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-colita-de-cuadril-estancias-coto-x-kg/_/A-00047990-00047990-200"
+
+pag11=read_html(url11)
+
+n11 = pag11 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p11 = pag11 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p11l <- regmatches(p11, regexpr("\\$[0-9,.]+", p11))
+
+n11
+p11l
+
+# 12 Nalga Estancias Coto X KG
+
+
+url12 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-nalga-estancias-coto-x-kg/_/A-00047991-00047991-200"
+
+pag12=read_html(url12)
+
+n12 = pag12 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p12 = pag12 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p12l <- regmatches(p12, regexpr("\\$[0-9,.]+", p12))
+
+n12
+p12l
+
+
+# 13 Hamburguesa Receta Especia Swift Cja 320 Grm
+
+
+url13 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-hamburguesa-receta-especia-swift-cja-320-grm/_/A-00480384-00480384-200"
+
+pag13=read_html(url13)
+
+n13 = pag13 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p13 = pag13 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p13l <- regmatches(p13, regexpr("\\$[0-9,.]+", p13))
+
+n13
+p13l
+
+
+# 14 Pata Muslo Sin Piel X Kg Congelados
+
+
+url14 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pata-muslo-sin-piel-x-kg-congelados/_/A-00042215-00042215-200"
+
+pag14=read_html(url14)
+
+n14 = pag14 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p14 = pag14 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p14l <- regmatches(p14, regexpr("\\$[0-9,.]+", p14))
+
+n14
+p14l
+
+
+# 15 Filet De Merluza A La Romana Solimeno 400 Grm
+
+
+url15 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-filet-de-merluza-a-la-romana-solimeno-400-grm/_/A-00543046-00543046-200"
+
+pag15=read_html(url15)
+
+n15 = pag15 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p15 = pag15 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p15l <- regmatches(p15, regexpr("\\$[0-9,.]+", p15))
+
+n15
+p15l
+
+# 16 Salchicha PALADINI X6 Uni 225g
+
+
+url16 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-salchicha-paladini-x6-uni-225g/_/A-00014508-00014508-200"
+
+pag16=read_html(url16)
+
+n16 = pag16 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p16 = pag16 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p16l <- regmatches(p16, regexpr("\\$[0-9,.]+", p16))
+
+n16
+p16l
+
+
+# 17 Jamon Cocido Feteado Bocatti Bli 130 Grm
+
+
+url17 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-jamon-cocido-feteado-bocatti-bli-130-grm/_/A-00022532-00022532-200"
+
+pag17=read_html(url17)
+
+n17 = pag17 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p17 = pag17 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p17l <- regmatches(p17, regexpr("\\$[0-9,.]+", p17))
+
+n17
+p17l
+
+
+# 18 Mini Salchichón Triple Paladini Uni 300 Grm
+
+
+url18 = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mini-salchichon-triple-paladini-uni-300-grm/_/A-00522349-00522349-200"
+
+pag18=read_html(url18)
+
+n18 = pag18 %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p18 = pag18 %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p18l <- regmatches(p18, regexpr("\\$[0-9,.]+", p18))
+
+n18
+p18l
+
+
+# 19 Salame Milan Feteado Lario X 150 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-salame-milan-feteado-lario-x-150-grm/_/A-00524793-00524793-200"
+
+pag=read_html(url)
+
+n19 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p19 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p19l <- regmatches(p19, regexpr("\\$[0-9,.]+", p19))
+
+n19
+p19l
+
+
+# 20 Aceite Girasol NATURA Botella 1.5
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-aceite-girasol-natura-botella-15-l/_/A-00014076-00014076-200"
+
+pag=read_html(url)
+
+n20 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p20 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p20l <- regmatches(p20, regexpr("\\$[0-9,.]+", p20))
+
+n20
+p20l
+
+
+
+# 21 Leche Entera Clasica La Serenisima Botella Larga Vida 1l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-entera-clasica-la-serenisima-botella-larga-vida-1l/_/A-00253103-00253103-200"
+
+pag=read_html(url)
+
+n21 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p21 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p21l <- regmatches(p21, regexpr("\\$[0-9,.]+", p21))
+
+n21
+p21l
+
+
+# 22 Leche E/Polvo Bebe 1 Sancor Est 800 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-e-polvo-bebe-1-sancor-est-800-grm/_/A-00511772-00511772-200"
+
+pag=read_html(url)
+
+n22 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p22 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p22l <- regmatches(p22, regexpr("\\$[0-9,.]+", p22))
+
+n22
+p22l
+
+
+# 23 Queso Cremón Doble Crema La Serenísima - Unidad Aprox. 500g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-cremon-doble-crema-la-serenisima---unidad-aprox-500g/_/A-00047711-00047711-200"
+
+pag=read_html(url)
+
+n23 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p23 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p23l <- regmatches(p23, regexpr("\\$[0-9,.]+", p23))
+
+n23
+p23l
+
+# 24 Pategras Selección Horma Santa Rosa X 1 Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pategras-seleccion-horma-santa-rosa-x-1-kg/_/A-00013931-00013931-200"
+
+pag=read_html(url)
+
+n24 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p24 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p24l <- regmatches(p24, regexpr("\\$[0-9,.]+", p24))
+
+n24
+p24l
+
+# 25 Queso Sardo Centro De Horma Nonna Pia 250g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-sardo-centro-de-horma-nonna-pia-250g/_/A-00579515-00579515-200"
+
+pag=read_html(url)
+
+n25 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p25 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p25l <- regmatches(p25, regexpr("\\$[0-9,.]+", p25))
+
+n25
+p25l
+
+
+# 26 Manteca LA SERENISIMA 100gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manteca-la-serenisima-100gr/_/A-00003817-00003817-200"
+
+pag=read_html(url)
+
+n26 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p26 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p26l <- regmatches(p26, regexpr("\\$[0-9,.]+", p26))
+
+n26
+p26l
+
+# 27 Yogur Firme Vainilla La Serenísima Clásico 120gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yogur-firme-vainilla-la-serenisima-clasico-120gr/_/A-00562334-00562334-200"
+
+pag=read_html(url)
+
+n27 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p27 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p27l <- regmatches(p27, regexpr("\\$[0-9,.]+", p27))
+
+n27
+p27l
+
+# 28 Dulce Leche Colonial LA SERENISIMA 400g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dulce-leche-colonial-la-serenisima-400g/_/A-00510307-00510307-200"
+
+pag=read_html(url)
+
+n28 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p28 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p28l <- regmatches(p28, regexpr("\\$[0-9,.]+", p28))
+
+n28
+p28l
+
+
+# 29 Huevo Blanco Grande 6u
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-huevo-blanco-grande-6u/_/A-00022863-00022863-200"
+
+pag=read_html(url)
+
+n29 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p29 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p29l <- regmatches(p29, regexpr("\\$[0-9,.]+", p29))
+
+n29
+p29l
+
+
+# 30 Manzana Comercial X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manzana-comercial-x-kg/_/A-00061002-00061002-200"
+
+pag=read_html(url)
+
+n30 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p30 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p30l <- regmatches(p30, regexpr("\\$[0-9,.]+", p30))
+
+n30
+p30l
+
+
+# 31 Limon Comercia Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-limon-comercia---xkg/_/A-00061007-00061007-200"
+
+pag=read_html(url)
+
+n31 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p31 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p31l <- regmatches(p31, regexpr("\\$[0-9,.]+", p31))
+
+n31
+p31l
+
+# 31 Limon Comercia Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-limon-comercia---xkg/_/A-00061007-00061007-200"
+
+pag=read_html(url)
+
+n31 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p31 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p31l <- regmatches(p31, regexpr("\\$[0-9,.]+", p31))
+
+n31
+p31l
+
+# 32 Naranja Jugo Xkg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-naranja-jugo---xkg/_/A-00061005-00061005-200"
+
+pag=read_html(url)
+
+n32 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p32 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p32l <- regmatches(p32, regexpr("\\$[0-9,.]+", p32))
+
+n32
+p32l
+
+
+# 33 Banana Cavendish Xkg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-banana-cavendish---xkg/_/A-00000446-00000446-200"
+
+pag=read_html(url)
+
+n33 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p33 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p33l <- regmatches(p33, regexpr("\\$[0-9,.]+", p33))
+
+n33
+p33l
+
+# 34 Batata Xkg 
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-batata-xkg---xkg/_/A-00072041-00072041-200"
+
+pag=read_html(url)
+
+n34 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p34 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p34l <- regmatches(p34, regexpr("\\$[0-9,.]+", p34))
+
+n34
+p34l
+
+
+# 35 Papa Blanca . Xkg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-papa-blanca----xkg/_/A-00000695-00000695-200"
+
+pag=read_html(url)
+
+n35 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p35 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p35l <- regmatches(p35, regexpr("\\$[0-9,.]+", p35))
+
+n35
+p35l
+
+
+# 36 Cebolla Blanca X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cebolla-blanca-x-kg/_/A-00079891-00079891-200"
+
+pag=read_html(url)
+
+n36 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p36 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p36l <- regmatches(p36, regexpr("\\$[0-9,.]+", p36))
+
+n36
+p36l
+
+# 37 Lechuga Criolla X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-lechuga-criolla-x-kg/_/A-00000649-00000649-200"
+
+pag=read_html(url)
+
+n37 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p37 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p37l <- regmatches(p37, regexpr("\\$[0-9,.]+", p37))
+
+n37
+p37l
+
+
+# 38 Tomate Red X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tomate-red-x-kg/_/A-00000684-00000684-200"
+
+pag=read_html(url)
+
+n38 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p38 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p38l <- regmatches(p38, regexpr("\\$[0-9,.]+", p38))
+
+n38
+p38l
+
+
+# 39 Zapallo Anco X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-zapallo-anco-x-kg/_/A-00000688-00000688-200"
+
+pag=read_html(url)
+
+n39 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p39 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p39l <- regmatches(p39, regexpr("\\$[0-9,.]+", p39))
+
+n39
+p39l
+
+
+# 40 Tomate Perita ARCOR Lata 400 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tomate-perita-arcor---lata-400-gr/_/A-00047153-00047153-200"
+
+pag=read_html(url)
+
+n40 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p40 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p40l <- regmatches(p40, regexpr("\\$[0-9,.]+", p40))
+
+n40
+p40l
+
+
+# 41 Arvejas Secas Arcor 300 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arvejas-secas-arcor-300-grm/_/A-00532713-00532713-200"
+
+pag=read_html(url)
+
+n41 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p41 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p41l <- regmatches(p41, regexpr("\\$[0-9,.]+", p41))
+
+n41
+p41l
+
+
+# 42 Azúcar Superior Real LEDESMA 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-azucar-superior-real-ledesma-1kg/_/A-00218834-00218834-200"
+
+pag=read_html(url)
+
+n42 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p42 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p42l <- regmatches(p42, regexpr("\\$[0-9,.]+", p42))
+
+n42
+p42l
+
+
+# 43 Edulcorante HILERET Sweet Caja Sobres X 400
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-edulcorante-hileret-sweet-caja-sobres-x-400/_/A-00288788-00288788-200"
+
+pag=read_html(url)
+
+n43 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p43 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p43l <- regmatches(p43, regexpr("\\$[0-9,.]+", p43))
+
+n43
+p43l
+
+
+# 44 Sal Fina En Saler Celusal Sal 250 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-sal-fina-en-saler-celusal-sal-250-grm/_/A-00051732-00051732-200"
+
+pag=read_html(url)
+
+n44 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p44 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p44l <- regmatches(p44, regexpr("\\$[0-9,.]+", p44))
+
+n44
+p44l
+
+
+# 45 Flan Sabor Vainilla Exquisita Sob 40 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-flan-sabor-vainilla-exquisita-sob-40-grm/_/A-00520473-00520473-200"
+
+pag=read_html(url)
+
+n45 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p45 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p45l <- regmatches(p45, regexpr("\\$[0-9,.]+", p45))
+
+n45
+p45l
+
+
+# 46 Gaseosa Coca-Cola Sabor Original 1,25 Lt
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-gaseosa-coca-cola-sabor-original--125-lt/_/A-00474292-00474292-200"
+
+pag=read_html(url)
+
+n46 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p46 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p46l <- regmatches(p46, regexpr("\\$[0-9,.]+", p46))
+
+n46
+p46l
+
+
+# 47 Agua Mineralizada Artificialmente Glaciar 2 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-mineralizada-artificialmente-glaciar-2-l/_/A-00011378-00011378-200"
+
+pag=read_html(url)
+
+n47 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p47 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p47l <- regmatches(p47, regexpr("\\$[0-9,.]+", p47))
+
+n47
+p47l
+
+
+# 48 Jugo CITRIC Naranja Con Pulpa Ttb 500 CC
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-jugo-citric-naranja-con-pulpa-ttb-500-cc/_/A-00135293-00135293-200"
+
+pag=read_html(url)
+
+n48 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p48 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p48l <- regmatches(p48, regexpr("\\$[0-9,.]+", p48))
+
+n48
+p48l
+
+
+# 49 Cafe Molido Torrado Equilibrado LA VIRGINIA Paquete 500g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cafe-molido-torrado-equilibrado-la-virginia-paquete-500g/_/A-00514016-00514016-200"
+
+pag=read_html(url)
+
+n49 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p49 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p49l <- regmatches(p49, regexpr("\\$[0-9,.]+", p49))
+
+n49
+p49l
+
+
+# 50 Yerba Mate AMANDA Paquete 500 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yerba-mate-amanda-paquete-500-gr/_/A-00251288-00251288-200"
+
+pag=read_html(url)
+
+n50 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p50 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p50l <- regmatches(p50, regexpr("\\$[0-9,.]+", p50))
+
+n50
+p50l
+
+
+# 51 Té GREEN HILLS Caja 100 Saquitos
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-te-green-hills-caja-100-saquitos/_/A-00001171-00001171-200"
+
+pag=read_html(url)
+
+n51 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p51 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p51l <- regmatches(p51, regexpr("\\$[0-9,.]+", p51))
+
+n51
+p51l
+
+
+# 52 Queso Crema Clásico CASANCREM 480gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-crema-clasico-casancrem-480gr/_/A-00572017-00572017-200"
+
+pag=read_html(url)
+
+n52 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p52 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p52l <- regmatches(p52, regexpr("\\$[0-9,.]+", p52))
+
+n52
+p52l
+
+# 53 Carnaza X KG
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-carnaza-x-kg/_/A-00041383-00041383-200"
+
+pag=read_html(url)
+
+n53 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p53 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p53l <- regmatches(p53, regexpr("\\$[0-9,.]+", p53))
+
+n53
+p53l
+
+# 54 Osobuco De Garron X KG
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-osobuco-de-garron-x-kg/_/A-00041463-00041463-200"
+
+pag=read_html(url)
+
+n54 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p54 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p54l <- regmatches(p54, regexpr("\\$[0-9,.]+", p54))
+
+n54
+p54l
+
+
+# 55 Higado X KG
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-higado-x-kg/_/A-00000029-00000029-200"
+
+pag=read_html(url)
+
+n55 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p55 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p55l <- regmatches(p55, regexpr("\\$[0-9,.]+", p55))
+
+n55
+p55l
+
+
+# 56 Mandarina Nova X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/_/A-00000204-00000204-200/"
+
+pag=read_html(url)
+
+n56 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p56 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p56l <- regmatches(p56, regexpr("\\$[0-9,.]+", p56))
+
+n56
+p56l
+
+# 57 Pera Williams Seleccion X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pera-williams-seleccion-x-kg/_/A-00000543-00000543-200"
+
+pag=read_html(url)
+
+n57 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p57 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p57l <- regmatches(p57, regexpr("\\$[0-9,.]+", p57))
+
+n57
+p57l
+
+
+# 58 Acelga X Uni
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-acelga-x-uni/_/A-00040156-00040156-200"
+
+pag=read_html(url)
+
+n58 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p58 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p58l <- regmatches(p58, regexpr("\\$[0-9,.]+", p58))
+
+n58
+p58l
+
+
+# 59 Lentejas Secas Remojadas Ciudad Del Lago 300 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-lentejas-secas-remojadas-ciudad-del-lago-300-grm/_/A-00526246-00526246-200"
+
+pag=read_html(url)
+
+n59 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p59 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p59l <- regmatches(p59, regexpr("\\$[0-9,.]+", p59))
+
+n59
+p59l
+
+
+
+# 60 Dulce De Batata Esnaola Cja 500 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dulce-de-batata-esnaola-cja-500-grm/_/A-00004139-00004139-200"
+
+pag=read_html(url)
+
+n60 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p60 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p60l <- regmatches(p60, regexpr("\\$[0-9,.]+", p60))
+
+n60
+p60l
+
+
+# 61 Mermelada Frutilla Bc La Campagnola Fra 390 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mermelada-frutilla-bc-la-campagnola-fra-390-grm/_/A-00523165-00523165-200"
+
+pag=read_html(url)
+
+n61 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p61 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p61l <- regmatches(p61, regexpr("\\$[0-9,.]+", p61))
+
+n61
+p61l
+
+
+# 62 Mayonesa NATURA Pouch 475 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mayonesa-natura-pouch-475-gr/_/A-00075721-00075721-200"
+
+pag=read_html(url)
+
+n62 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p62 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p62l <- regmatches(p62, regexpr("\\$[0-9,.]+", p62))
+
+n62
+p62l
+
+
+# 63 Vinagre Alcohol MENOYO Pet 1 Ltr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vinagre-alcohol-menoyo-pet-1-ltr/_/A-00007197-00007197-200"
+
+pag=read_html(url)
+
+n63 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p63 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p63l <- regmatches(p63, regexpr("\\$[0-9,.]+", p63))
+
+n63
+p63l
+
+
+# 64 Caldo Deshidratado Sabor Carne Knorr 114g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-caldo-deshidratado-sabor-carne-knorr-114g/_/A-00580653-00580653-200"
+
+pag=read_html(url)
+
+n64 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p64 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p64l <- regmatches(p64, regexpr("\\$[0-9,.]+", p64))
+
+n64
+p64l
+
+
+
+# 65 Cerveza QUILMES Botella 1 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cerveza--quilmes---botella-1-l/_/A-00238214-00238214-200"
+
+pag=read_html(url)
+
+n65 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p65 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p65l <- regmatches(p65, regexpr("\\$[0-9,.]+", p65))
+
+n65
+p65l
+
+
+
+# 66 Vino Malbec TRUMPETER Bot 750 CC
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vino-malbec-trumpeter-bot-750-cc/_/A-00011882-00011882-200"
+
+pag=read_html(url)
+
+n66 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p66 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p66l <- regmatches(p66, regexpr("\\$[0-9,.]+", p66))
+
+n66
+p66l
+
+
+# 67 Zanahoria Seleccion Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-zanahoria-seleccion---xkg/_/A-00000686-00000686-200"
+
+pag=read_html(url)
+
+n67 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p67 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p67l <- regmatches(p67, regexpr("\\$[0-9,.]+", p67))
+
+n67
+p67l
+
+
+# 68 Polenta MORIXE 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-polenta-morixe-1kg/_/A-00511516-00511516-200"
+
+pag=read_html(url)
+
+n68 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p68 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p68l <- regmatches(p68, regexpr("\\$[0-9,.]+", p68))
+
+n68
+p68l
+
+
+# 69 Soda Cordoba Sifon 2l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-soda-cordoba-sifon-2l/_/A-00580861-00580861-200"
+
+pag=read_html(url)
+
+n69 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p69 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p69l <- regmatches(p69, regexpr("\\$[0-9,.]+", p69))
+
+n69
+p69l
+
+
+# 70 Gaseosa Cola Pepsi 2l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-gaseosa-cola-pepsi-2l/_/A-00568189-00568189-200"
+
+pag=read_html(url)
+
+n70 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p70 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p70l <- regmatches(p70, regexpr("\\$[0-9,.]+", p70))
+
+n70
+p70l
+
+# 71 Gaseosa Cola Cunnington 2250ml
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-gaseosa-cola-cunnington-2250ml/_/A-00566101-00566101-200"
+
+pag=read_html(url)
+
+n71 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p71 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p71l <- regmatches(p71, regexpr("\\$[0-9,.]+", p71))
+
+n71
+p71l
+
+
+# 72 Yerba Mate 4 Flex Union 500g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yerba-mate-4-flex-union-500g/_/A-00499472-00499472-200"
+
+pag=read_html(url)
+
+n72 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p72 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p72l <- regmatches(p72, regexpr("\\$[0-9,.]+", p72))
+
+n72
+p72l
+
+# 73 Yerba Mate CANARIAS Paquete 1 Kg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yerba-mate-canarias-paquete-1-kg/_/A-00135321-00135321-200"
+
+pag=read_html(url)
+
+n73 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p73 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p73l <- regmatches(p73, regexpr("\\$[0-9,.]+", p73))
+
+n73
+p73l
+
+
+# 74 Agua Mineral Natural VILLA DEL SUR 1.65 L
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-mineral-natural-villa-del-sur-165-l/_/A-00258625-00258625-200"
+
+pag=read_html(url)
+
+n74 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p74 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p74l <- regmatches(p74, regexpr("\\$[0-9,.]+", p74))
+
+n74
+p74l
+
+
+# 75 Agua Mineral Natural De Manantial Eco De Los Andes 1.5 L
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-mineral-natural-de-manantial-eco-de-los-andes-15-l/_/A-00010405-00010405-200"
+
+pag=read_html(url)
+
+n75 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p75 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p75l <- regmatches(p75, regexpr("\\$[0-9,.]+", p75))
+
+n75
+p75l
+
+# 76 Asado De Bife Coto Xkg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-asado-de-bife-coto-xkg/_/A-00041467-00041467-200"
+
+pag=read_html(url)
+
+n76 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p76 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p76l <- regmatches(p76, regexpr("\\$[0-9,.]+", p76))
+
+n76
+p76l
+
+
+# 77 Picada Especial X KG
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-picada-especial-x-kg/_/A-00069607-00069607-200"
+
+pag=read_html(url)
+
+n77 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p77 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p77l <- regmatches(p77, regexpr("\\$[0-9,.]+", p77))
+
+n77
+p77l
+
+# 78 Pollo Congelado X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pollo-congelado-x-kg/_/A-00042989-00042989-200"
+
+pag=read_html(url)
+
+n78 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p78 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p78l <- regmatches(p78, regexpr("\\$[0-9,.]+", p78))
+
+n78
+p78l
+
+
+# 79 Baguettin COTO X Uni
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-baguettin-coto-x-uni/_/A-00044087-00044087-200"
+
+pag=read_html(url)
+
+n79 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p79 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p79l <- regmatches(p79, regexpr("\\$[0-9,.]+", p79))
+
+n79
+p79l
+
+
+# 80 Pan Flautita Coto X Uni
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pan-flautita-coto-x-uni/_/A-00044657-00044657-200"
+
+pag=read_html(url)
+
+n80 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p80 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p80l <- regmatches(p80, regexpr("\\$[0-9,.]+", p80))
+
+n80
+p80l
+
+# 81 Leche Entera Larga Vida Ilolay Ttb 1 Ltr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-entera-larga-vida-ilolay-ttb-1-ltr/_/A-00527739-00527739-200"
+
+pag=read_html(url)
+
+n81 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p81 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p81l <- regmatches(p81, regexpr("\\$[0-9,.]+", p81))
+
+n81
+p81l
+
+# 82 Leche Entera Larga Vida Uat 3% Tres Niñas 1l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-entera-larga-vida-uat-3-tres-ninas-1l/_/A-00560595-00560595-200"
+
+pag=read_html(url)
+
+n82 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p82 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p82l <- regmatches(p82, regexpr("\\$[0-9,.]+", p82))
+
+n82
+p82l
+
+# 83 Pategras Fraccion VERONICA Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pategras-fraccion-veronica-xkg/_/A-00017268-00017268-200"
+
+pag=read_html(url)
+
+n83 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p83 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p83l <- regmatches(p83, regexpr("\\$[0-9,.]+", p83))
+
+n83
+p83l
+
+# 84 Pategrás ESTILO REAL X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pategras-estilo-real-x-kg/_/A-00000153-00000153-200"
+
+pag=read_html(url)
+
+n84 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p84 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p84l <- regmatches(p84, regexpr("\\$[0-9,.]+", p84))
+
+n84
+p84l
+
+# 85 Papa Negra Selec Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-papa-negra-selec---xkg/_/A-00060947-00060947-200"
+
+pag=read_html(url)
+
+n85 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p85 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p85l <- regmatches(p85, regexpr("\\$[0-9,.]+", p85))
+
+n85
+p85l
+
+# 86 Tomate Perita Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tomate-perit----xkg/_/A-00000683-00000683-200"
+
+pag=read_html(url)
+
+n86 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p86 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p86l <- regmatches(p86, regexpr("\\$[0-9,.]+", p86))
+
+n86
+p86l
+
+# 87 Cerveza Dorada Brahma 1l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cerveza-dorada-brahma-1l/_/A-00566207-00566207-200"
+
+pag=read_html(url)
+
+n87 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p87 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p87l <- regmatches(p87, regexpr("\\$[0-9,.]+", p87))
+
+n87
+p87l
+
+# 88 Agua Sin Gas Mineral Villavicencio 1500c
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-sin-gas-mineral-villavicencio-1500c/_/A-00574451-00574451-200"
+
+pag=read_html(url)
+
+n88 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p88 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p88l <- regmatches(p88, regexpr("\\$[0-9,.]+", p88))
+
+n88
+p88l
+
+# 89 Agua Sin Gas Cordoba 6.5l
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-sin-gas-cordoba-65l/_/A-00580862-00580862-200"
+
+pag=read_html(url)
+
+n89 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p89 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p89l <- regmatches(p89, regexpr("\\$[0-9,.]+", p89))
+
+n89
+p89l
+
+# 90 Jugo TUTTI Manzana Tetrabrik 1 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-jugo-tutti-manzana-tetrabrik-1-l/_/A-00460769-00460769-200"
+
+pag=read_html(url)
+
+n90 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p90 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p90l <- regmatches(p90, regexpr("\\$[0-9,.]+", p90))
+
+n90
+p90l
+
+# 91 Jugo CEPITA DEL VALLE Fresh Pomelo 1,5 Lt
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-jugo-cepita-del-valle-fresh-pomelo-15-lt/_/A-00495550-00495550-200"
+
+pag=read_html(url)
+
+n91 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p91 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p91l <- regmatches(p91, regexpr("\\$[0-9,.]+", p91))
+
+n91
+p91l
+
+# 92 Vino Tinto Dulce Toro Ttb 1 Ltr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vino-tinto-dulce-toro-ttb-1-ltr/_/A-00105735-00105735-200"
+
+pag=read_html(url)
+
+n92 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p92 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p92l <- regmatches(p92, regexpr("\\$[0-9,.]+", p92))
+
+n92
+p92l
+
+# 93 Vino Blend Reserve ALMA MORA Bot 750 Ml
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vino-blend-reserve-alma-mora-bot-750-ml/_/A-00469217-00469217-200"
+
+pag=read_html(url)
+
+n93 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p93 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p93l <- regmatches(p93, regexpr("\\$[0-9,.]+", p93))
+
+n93
+p93l
+
+# 94 Vino Malbec Luigi Bosca 750ml
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vino-malbec-luigi-bosca-750ml/_/A-00570463-00570463-200"
+
+pag=read_html(url)
+
+n94 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p94 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p94l <- regmatches(p94, regexpr("\\$[0-9,.]+", p94))
+
+n94
+p94l
+
+
+# 94 Vino Malbec Luigi Bosca 750ml
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vino-malbec-luigi-bosca-750ml/_/A-00570463-00570463-200"
+
+pag=read_html(url)
+
+n94 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p94 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p94l <- regmatches(p94, regexpr("\\$[0-9,.]+", p94))
+
+n94
+p94l
+
+
+
+# 95 Galletitas Sin Sal GRANIX 555g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-galletitas-sin-sal-granix-555g/_/A-00002544-00002544-200"
+
+pag=read_html(url)
+
+n95 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p95 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p95l <- regmatches(p95, regexpr("\\$[0-9,.]+", p95))
+
+n95
+p95l
+
+
+# 96 Galletitas Crackers Sandwich TRAVIATA 303g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-galletitas-crackers-sandwich-traviata-303g/_/A-00104252-00104252-200"
+
+pag=read_html(url)
+
+n96 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p96 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p96l <- regmatches(p96, regexpr("\\$[0-9,.]+", p96))
+
+n96
+p96l
+
+# 97 Bizcochos Dulces Don Satur Bsa 200 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-bizcochos-dulces-don-satur-bsa-200-grm/_/A-00109386-00109386-200"
+
+pag=read_html(url)
+
+n97 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p97 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p97l <- regmatches(p97, regexpr("\\$[0-9,.]+", p97))
+
+n97
+p97l
+
+# 98 Galletitas OREO Rellenas Con Crema Sabor Original 118g. Menos Sodio.
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-galletitas-oreo-rellenas-con-crema-sabor-original-118g-menos-sodio/_/A-00532297-00532297-200"
+
+pag=read_html(url)
+
+n98 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p98 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p98l <- regmatches(p98, regexpr("\\$[0-9,.]+", p98))
+
+n98
+p98l
+
+
+# 99 Harina Trigo 0000 Fortificado Con Hierro Favorita 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-harina-trigo-0000-fortificado-con-hierro-favorita-1kg/_/A-00577876-00577876-200"
+
+pag=read_html(url)
+
+n99 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p99 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p99l <- regmatches(p99, regexpr("\\$[0-9,.]+", p99))
+
+n99
+p99l
+
+
+# 100 Harina Trigo CASERITA 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-harina-trigo-caserita-1kg/_/A-00005235-00005235-200"
+
+pag=read_html(url)
+
+n100 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p100 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p100l <- regmatches(p100, regexpr("\\$[0-9,.]+", p100))
+
+n100
+p100l
+
+
+# 101 Arroz Parboil Gallo Oro 1kg
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arroz-parboil-gallo-oro-1kg/_/A-00561454-00561454-200"
+
+pag=read_html(url)
+
+n101 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p101 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p101l <- regmatches(p101, regexpr("\\$[0-9,.]+", p101))
+
+n101
+p101l
+
+
+# 102 Arroz Largo Fino LUCCHETTI 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arroz-largo-fino-lucchetti-1kg/_/A-00571989-00571989-200"
+
+pag=read_html(url)
+
+n102 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p102 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p102l <- regmatches(p102, regexpr("\\$[0-9,.]+", p102))
+
+n102
+p102l
+
+
+# 103 Fideos Tirabuzon N° 28 Matarazzo 500g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-tirabuzon-n-28-matarazzo-500g/_/A-00573921-00573921-200"
+
+pag=read_html(url)
+
+n103 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p103 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p103l <- regmatches(p103, regexpr("\\$[0-9,.]+", p103))
+
+n103
+p103l
+
+
+# 104 Fideos Coditos TERRABUSI 500g
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-coditos-terrabusi-500g/_/A-00573913-00573913-200"
+
+pag=read_html(url)
+
+n104 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p104 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p104l <- regmatches(p104, regexpr("\\$[0-9,.]+", p104))
+
+n104
+p104l
+
+
+# 105 RUCULA
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-rucula-x-uni/_/A-00039566-00039566-200"
+
+pag=read_html(url)
+
+n105 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p105 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p105l <- regmatches(p105, regexpr("\\$[0-9,.]+", p105))
+
+n105
+p105l
+
+
+
+# 106 salsa cesar
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-salsa-caesar-dos-anclas-bot-350-grm/_/A-00531121-00531121-200"
+
+pag=read_html(url)
+
+n106 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p106 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p106l <- regmatches(p106, regexpr("\\$[0-9,.]+", p106))
+
+n106
+p106l
+
+
+# 107 Aceite Girasol CAÑUELAS Botella 1.5 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-aceite-girasol--canuelas---botella-15-l/_/A-00099437-00099437-200"
+
+pag=read_html(url)
+
+n107 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p107 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p107l <- regmatches(p107, regexpr("\\$[0-9,.]+", p107))
+
+n107
+p107l
+
+# 108 Aceite Girasol Cocinero 900ml
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-aceite-girasol-cocinero-900ml/_/A-00577721-00577721-200"
+
+pag=read_html(url)
+
+n108 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p108 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p108l <- regmatches(p108, regexpr("\\$[0-9,.]+", p108))
+
+n108
+p108l
+
+# 109 Arvejas Partidas LA EGIPCIANA Bol 400 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arvejas-partidas-la-egipciana-bol-400-gr/_/A-00127115-00127115-200"
+
+pag=read_html(url)
+
+n109 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p109 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p109l <- regmatches(p109, regexpr("\\$[0-9,.]+", p109))
+
+n109
+p109l
+
+
+
+# 110 Arveja Seca/Rem INCA Lat 350 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arveja-seca-rem-inca-lat-350-gr/_/A-00128955-00128955-200"
+
+pag=read_html(url)
+
+n110 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p110 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p110l <- regmatches(p110, regexpr("\\$[0-9,.]+", p110))
+
+n110
+p110l
+
+# 111 Azúcar Ancaste 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-azucar-ancaste-1kg/_/A-00170370-00170370-200"
+
+pag=read_html(url)
+
+n111 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p111 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p111l <- regmatches(p111, regexpr("\\$[0-9,.]+", p111))
+
+n111
+p111l
+
+# 112 Azúcar AZUCEL 1kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-azucar-azucel-1kg/_/A-00298412-00298412-200"
+
+pag=read_html(url)
+
+n112 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p112 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p112l <- regmatches(p112, regexpr("\\$[0-9,.]+", p112))
+
+n112
+p112l
+
+# 113 Nescafé Gold X 100gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-nescafe-gold-x-100gr/_/A-00055646-00055646-200"
+
+pag=read_html(url)
+
+n113 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p113 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p113l <- regmatches(p113, regexpr("\\$[0-9,.]+", p113))
+
+n113
+p113l
+
+# 114 Cafe Molido Torrado CABRALES 1k
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cafe-molido-torrado-cabrales-1k/_/A-00061257-00061257-200"
+
+pag=read_html(url)
+
+n114 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p114 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p114l <- regmatches(p114, regexpr("\\$[0-9,.]+", p114))
+
+n114
+p114l
+
+# 115 Dulce Leche Clasico SANCOR Pot 400 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dulce-leche-clasico-sancor-pot-400-grm/_/A-00226340-00226340-200"
+
+pag=read_html(url)
+
+n115 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p115 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p115l <- regmatches(p115, regexpr("\\$[0-9,.]+", p115))
+
+n115
+p115l
+
+# 116 Dulce Leche Clásico Tonadita Pot 400 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dulce-leche-clasico-tonadita-pot-400-grm/_/A-00506277-00506277-200"
+
+pag=read_html(url)
+
+n116 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p116 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p116l <- regmatches(p116, regexpr("\\$[0-9,.]+", p116))
+
+n116
+p116l
+
+# 117 Cebolla A Granel X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cebolla-a-granel-x-kg/_/A-00000602-00000602-200"
+
+pag=read_html(url)
+
+n117 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p117 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p117l <- regmatches(p117, regexpr("\\$[0-9,.]+", p117))
+
+n117
+p117l
+
+# 118 Cebolla Seleccionada En Bolsita X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cebolla-seleccionada-en-bolsita-x-kg/_/A-00000615-00000615-200"
+
+pag=read_html(url)
+
+n118 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p118 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p118l <- regmatches(p118, regexpr("\\$[0-9,.]+", p118))
+
+n118
+p118l
+
+# 119 Cerveza Lager HEINEKEN Botella 1 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-cerveza-lager-heineken---botella-1-l/_/A-00047101-00047101-200"
+
+pag=read_html(url)
+
+n119 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p119 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p119l <- regmatches(p119, regexpr("\\$[0-9,.]+", p119))
+
+n119
+p119l
+
+# 120 Huevo Blanco Grand . Cja 12 Uni
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-huevo-blanco-grand--cja-12-uni/_/A-00022865-00022865-200"
+
+pag=read_html(url)
+
+n120 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p120 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p120l <- regmatches(p120, regexpr("\\$[0-9,.]+", p120))
+
+n120
+p120l
+
+# 121 Huevo Blanco . Coto Bli 12 Uni
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-huevo-blanco--coto-bli-12-uni/_/A-00234311-00234311-200"
+
+pag=read_html(url)
+
+n121 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p121 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p121l <- regmatches(p121, regexpr("\\$[0-9,.]+", p121))
+
+n121
+p121l
+
+
+# 122 Dce. Batata . Xkg 1 Kgm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dce-batata--xkg-1-kgm/_/A-00042378-00042378-200"
+
+pag=read_html(url)
+
+n122 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p122 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p122l <- regmatches(p122, regexpr("\\$[0-9,.]+", p122))
+
+n122
+p122l
+
+
+# 123 Dulce De Batata C/Chocolate Orieta Sch 500 Grm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-dulce-de-batata-c-chocolate-orieta-sch-500-grm/_/A-00515708-00515708-200"
+
+pag=read_html(url)
+
+n123 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p123 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p123l <- regmatches(p123, regexpr("\\$[0-9,.]+", p123))
+
+n123
+p123l
+
+# 124 Yogur Entero Vainilla Milkaut Pot 190 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yogur-entero-vainilla-milkaut-pot-190-gr/_/A-00498862-00498862-200"
+
+pag=read_html(url)
+
+n124 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p124 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p124l <- regmatches(p124, regexpr("\\$[0-9,.]+", p124))
+
+n124
+p124l
+
+# 125 Yogur Descremado Sabor Frutilla Tregar 125 Grm
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-yogur-descremado-sabor-frutilla-tregar-125-grm/_/A-00560046-00560046-200"
+
+pag=read_html(url)
+
+n125 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p125 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p125l <- regmatches(p125, regexpr("\\$[0-9,.]+", p125))
+
+n125
+p125l
+
+# 126 Vinagre Alcohol Favinco Pet 1 L
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vinagre-alcohol-favinco-pet-1-l/_/A-00222129-00222129-200"
+
+pag=read_html(url)
+
+n126 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p126 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p126l <- regmatches(p126, regexpr("\\$[0-9,.]+", p126))
+
+n126
+p126l
+
+# 127 Vinagre Alcohol COTO Pet 1 Ltr
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-vinagre-alcohol-coto-pet-1-ltr/_/A-00059476-00059476-200"
+
+pag=read_html(url)
+
+n127 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p127 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p127l <- regmatches(p127, regexpr("\\$[0-9,.]+", p127))
+
+n127
+p127l
+
+# 128 Agua Mineralizada Artificialmente Con Gas Glaciar 1.5 L
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-mineralizada-artificialmente-con-gas-glaciar-15-l/_/A-00034252-00034252-200"
+
+pag=read_html(url)
+
+n128 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p128 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p128l <- regmatches(p128, regexpr("\\$[0-9,.]+", p128))
+
+n128
+p128l
+
+# 129 Agua Mineral Natural De Manantial Con Gas Eco De Los Andes 1.5 L
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-mineral-natural-de-manantial-con-gas-eco-de-los-andes-15-l/_/A-00001655-00001655-200"
+
+pag=read_html(url)
+
+n129 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p129 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p129l <- regmatches(p129, regexpr("\\$[0-9,.]+", p129))
+
+n129
+p129l
+
+# 130 Sardo . Canut Xkg
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-sardo--canut-xkg/_/A-00000149-00000149-200"
+
+pag=read_html(url)
+
+n130 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p130 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p130l <- regmatches(p130, regexpr("\\$[0-9,.]+", p130))
+
+n130
+p130l
+
+# 131 Queso Sardo Vaquero X 1kg
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-sardo-vaquero-x-1kg/_/A-00015649-00015649-200"
+
+pag=read_html(url)
+
+n131 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p131 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p131l <- regmatches(p131, regexpr("\\$[0-9,.]+", p131))
+
+n131
+p131l
+
+# 132 Salame Milan Cagnoli Feteado Xkg
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-salame-milan-cagnoli-feteado-xkg/_/A-00036379-00036379-200"
+
+pag=read_html(url)
+
+n132 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p132 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p132l <- regmatches(p132, regexpr("\\$[0-9,.]+", p132))
+
+n132
+p132l
+
+# 133 Salame Milan Feteado Bocatti Bli 70 Grm
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-salame-milan-feteado-bocatti-bli-70-grm/_/A-00131585-00131585-200"
+
+pag=read_html(url)
+
+n133 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p133 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p133l <- regmatches(p133, regexpr("\\$[0-9,.]+", p133))
+
+n133
+p133l
+
+# 134 Sal Fina Modificada Clásica GENSER 300gr
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-sal-fina-modificada-clasica-genser-300gr/_/A-00115369-00115369-200"
+
+pag=read_html(url)
+
+n134 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p134 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p134l <- regmatches(p134, regexpr("\\$[0-9,.]+", p134))
+
+n134
+p134l
+
+# 135 Sal Fina DOS ANCLAS 500g
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-sal-fina-dos-anclas-500g/_/A-00135305-00135305-200"
+
+pag=read_html(url)
+
+n135 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p135 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p135l <- regmatches(p135, regexpr("\\$[0-9,.]+", p135))
+
+n135
+p135l
+
+# 136 Queso Crema LA PAULINA Tradicional 290 Gr
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-crema-la-paulina-tradicional-290-gr/_/A-00212429-00212429-200"
+
+pag=read_html(url)
+
+n136 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p136 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p136l <- regmatches(p136, regexpr("\\$[0-9,.]+", p136))
+
+n136
+p136l
+
+# 137 Queso Blanco Light CASANCREM 290g
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-queso-blanco-light-casancrem-290g/_/A-00572015-00572015-200"
+
+pag=read_html(url)
+
+n137 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p137 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p137l <- regmatches(p137, regexpr("\\$[0-9,.]+", p137))
+
+n137
+p137l
+
+
+# 138 Paleta Con Hueso Y Cuero De Cerdo X KG
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-paleta-con-hueso-y-cuero-de-cerdo-x-kg/_/A-00017696-00017696-200"
+
+pag=read_html(url)
+
+n138 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p138 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p138l <- regmatches(p138, regexpr("\\$[0-9,.]+", p138))
+
+n138
+p138l
+
+# 139 Mermelada Durazno Arcor Fra 454 Grm
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mermelada-durazno-arcor-fra-454-grm/_/A-00521371-00521371-200"
+
+pag=read_html(url)
+
+n139 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p139 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p139l <- regmatches(p139, regexpr("\\$[0-9,.]+", p139))
+
+n139
+p139l
+
+# 140 Mermelada Ciruela El Brocal 400g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mermelada-ciruela-el-brocal-400g/_/A-00475554-00475554-200"
+
+pag=read_html(url)
+
+n140 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p140 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p140l <- regmatches(p140, regexpr("\\$[0-9,.]+", p140))
+
+n140
+p140l
+
+
+# 141 Tapa De Nalga Estancias Coto X KG
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tapa-de-nalga-estancias-coto-x-kg/_/A-00048128-00048128-200"
+
+pag=read_html(url)
+
+n141 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p141 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p141l <- regmatches(p141, regexpr("\\$[0-9,.]+", p141))
+
+n141
+p141l
+
+# 142 Mayonesa Clásica HELLMANNS 950g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mayonesa-clasica-hellmanns-950g/_/A-00530667-00530667-200"
+
+pag=read_html(url)
+
+n142 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p142 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p142l <- regmatches(p142, regexpr("\\$[0-9,.]+", p142))
+
+n142
+p142l
+
+
+# 143 Mayonesa Light MENOYO 250cc
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mayonesa-light-menoyo-250cc/_/A-00527747-00527747-200"
+
+pag=read_html(url)
+
+n143 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p143 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p143l <- regmatches(p143, regexpr("\\$[0-9,.]+", p143))
+
+n143
+p143l
+
+
+# 144 Manteca La Paulina 100gr
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manteca-la-paulina-100gr/_/A-00212295-00212295-200"
+
+pag=read_html(url)
+
+n144 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p144 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p144l <- regmatches(p144, regexpr("\\$[0-9,.]+", p144))
+
+n144
+p14l
+
+
+# 145 Manteca TONADITA 100gr
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manteca-tonadita-100gr/_/A-00212047-00212047-200"
+pag=read_html(url)
+
+n145 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p145 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p145l = regmatches(p145, regexpr("\\$[0-9,.]+", p145))
+
+n145
+p145l
+
+# 146 Lentejas ELIO Bolsa 400 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-lentejas-elio-bolsa-400-gr/_/A-00027685-00027685-200"
+
+pag=read_html(url)
+
+n146 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p146 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p146l <- regmatches(p146, regexpr("\\$[0-9,.]+", p146))
+
+n146
+p146l
+
+# 147 Lentejas Secas Remojada INCA Lat 350 Grm
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-lentejas-secas-remojada-inca-lat-350-grm/_/A-00204315-00204315-200"
+
+pag=read_html(url)
+
+n147 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p147 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p147l <- regmatches(p147, regexpr("\\$[0-9,.]+", p147))
+
+n147
+p147l
+
+
+# 148 Polenta Instantanea Presto Pronta Paq 730 Grm
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-polenta-instantanea-presto-pronta-paq-730-grm/_/A-00532414-00532414-200"
+
+pag=read_html(url)
+
+n148 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p148 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p148l <- regmatches(p148, regexpr("\\$[0-9,.]+", p148))
+
+n148
+p148l
+
+
+# 149 Gall. Agua De Agua La Providen Paq 303 Grm
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-gall-agua-de-agua-la-providen-paq-303-grm/_/A-00469832-00469832-200"
+
+pag=read_html(url)
+
+n149 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p149 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p149l <- regmatches(p149, regexpr("\\$[0-9,.]+", p149))
+
+n149
+p149l
+
+
+# 150 Filet De Merluza Rebozado Granja Del Sol 500g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-filet-de-merluza-rebozado-granja-del-sol-500g/_/A-00578659-00578659-200"
+
+pag=read_html(url)
+
+n150 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p150 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p150l <- regmatches(p150, regexpr("\\$[0-9,.]+", p150))
+
+n150
+p150l
+
+
+# 151 Manzana Red . Xkg
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manzana-red----xkg/_/A-00000529-00000529-200"
+
+pag=read_html(url)
+
+n151 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p151 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p151l <- regmatches(p151, regexpr("\\$[0-9,.]+", p151))
+
+n151
+p151l
+
+
+# 152 Colita De Cuadril Especial 930gr X KG
+
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-colita-de-cuadril--especial-930gr-x-kg/_/A-00035018-00035018-200"
+
+pag=read_html(url)
+
+n152 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p152 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p152l <- regmatches(p152, regexpr("\\$[0-9,.]+", p152))
+
+n152
+p152l
+
+
+# 153 Caldo Deshidratado Sabor Gallina Knorr 57g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-caldo-deshidratado-sabor-gallina-knorr-57g/_/A-00580647-00580647-200"
+
+pag=read_html(url)
+
+n153 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p153 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p153l <- regmatches(p153, regexpr("\\$[0-9,.]+", p153))
+
+n153
+p153l
+
+
+# 154 Batata Americana Xkg 1 Kgm
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-batata-americana---xkg-1-kgm/_/A-00072044-00072044-200"
+
+pag=read_html(url)
+
+n154 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p154 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p154l <- regmatches(p154, regexpr("\\$[0-9,.]+", p154))
+
+n154
+p154l
+
+
+# 155 Platano X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-platano-x-kg/_/A-00000465-00000465-200"
+
+pag=read_html(url)
+
+n155 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p155 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p155l <- regmatches(p155, regexpr("\\$[0-9,.]+", p155))
+
+n155
+p155l
+
+
+# 156 Acelga Lavada Y Cortada SUEÑO VERDE X 400 Gr
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-acelga-lavada-y-cortada-sueno-verde-x-400-gr/_/A-00186721-00186721-200"
+
+pag=read_html(url)
+
+n156 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p156 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p156l <- regmatches(p156, regexpr("\\$[0-9,.]+", p156))
+
+n156
+p156l
+
+# 157 Manteca TONADITA 200g
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-manteca-tonadita-200g/_/A-00228676-00228676-200"
+
+pag=read_html(url)
+
+n157 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p157 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p157l <- regmatches(p157, regexpr("\\$[0-9,.]+", p157))
+
+n157
+p157l
+
+# 158 Leche Entera COTO Sachet 1 L
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-entera-coto-sachet-1-l/_/A-00010226-00010226-200"
+
+pag=read_html(url)
+
+n158 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p158 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p158l <- regmatches(p158, regexpr("\\$[0-9,.]+", p158))
+
+n158
+p158l
+
+# 159 Zapallo Japones Xkg
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-zapallo-japones---xkg/_/A-00017625-00017625-200"
+
+pag=read_html(url)
+
+n159 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p159 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p159l <- regmatches(p159, regexpr("\\$[0-9,.]+", p159))
+
+n159
+p159l
+
+# 160 Zanahoria Rallada ROCKY X 200 Gr
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-zanahoria-rallada--rocky-x-200-gr/_/A-00094495-00094495-200"
+
+pag=read_html(url)
+
+n160 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p160 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p160l <- regmatches(p160, regexpr("\\$[0-9,.]+", p160))
+
+n160
+p160l
+
+# 161 Limón Caipirinha X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-limon-caipirinha--x-kg/_/A-00000555-00000555-200"
+
+pag=read_html(url)
+
+n161 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p161 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p161l <- regmatches(p161, regexpr("\\$[0-9,.]+", p161))
+
+n161
+p161l
+
+# 162 Lechuga Capuchina X Kg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-lechuga-capuchina-x-kg/_/A-00000648-00000648-200"
+
+pag=read_html(url)
+
+n162 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p162 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p162l <- regmatches(p162, regexpr("\\$[0-9,.]+", p162))
+
+n162
+p162l
+
+# 163 Pera William . Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pera-william----xkg/_/A-00017719-00017719-200"
+
+pag=read_html(url)
+
+n163 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p163 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p163l <- regmatches(p163, regexpr("\\$[0-9,.]+", p163))
+
+n163
+p163l
+
+# 164 Naranja Selección Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-naranja-seleccion-xkg/_/A-00017121-00017121-200"
+
+pag=read_html(url)
+
+n164 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p164 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.price_only_discount > span > span")%>% html_text()
+
+p164l <- regmatches(p164, regexpr("\\$[0-9,.]+", p164))
+
+n164
+p164l
+
+# 165 Naranja Producto Espec Xkg
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-naranja-producto-espec---xkg/_/A-00040345-00040345-200"
+
+pag=read_html(url)
+
+n165 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p165 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p165l <- regmatches(p165, regexpr("\\$[0-9,.]+", p165))
+
+n165
+p165l
+
+# 166 Mandarina Bolsita Coto Xkg 1 Kgm
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-mandarina-bolsita-coto-xkg-1-kgm/_/A-00023890-00023890-200"
+
+pag=read_html(url)
+
+n166 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p166 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p166l <- regmatches(p166, regexpr("\\$[0-9,.]+", p166))
+
+n166
+p166l
+
+# 167 Leche Larga Vida Entera COTO Ttb 1 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-larga-vida-entera-coto-ttb-1-l/_/A-00008899-00008899-200"
+
+pag=read_html(url)
+
+n167 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p167 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.first_price_discount_container > span")%>% html_text()
+
+p167l <- regmatches(p167, regexpr("\\$[0-9,.]+", p167))
+
+n167
+p167l
+
+# 168 Leche Larga Vida Entera CIUDAD DEL LAGO Ttb 1 L
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-leche-larga-vida-entera-ciudad-del-lago-ttb-1-l/_/A-00079850-00079850-200"
+
+pag=read_html(url)
+
+n168 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p168 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > div.product_discount_container > div > div.first_price_discount_container > span")%>% html_text()
+
+p168l <- regmatches(p168, regexpr("\\$[0-9,.]+", p168))
+
+n168
+p168l
+
+# 169 Sardo . Santa Ros Xkg
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-sardo--santa-ros-xkg/_/A-00000225-00000225-200"
+
+pag=read_html(url)
+
+n169 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p169 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p169l <- regmatches(p169, regexpr("\\$[0-9,.]+", p169))
+
+n169
+p169l
+
+# 170 Asado (peso Aproximado De La Unidad 2.170 Kg) X KG
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-asado--(peso-aproximado-de-la-unidad-2170-kg)-x-kg/_/A-00035015-00035015-200"
+
+pag=read_html(url)
+
+n170 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p170 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p170l <- regmatches(p170, regexpr("\\$[0-9,.]+", p170))
+
+n170
+p170l
+
+# 171 Tapa De Asado Especial X KG
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tapa-de-asado--especial-x-kg/_/A-00047861-00047861-200"
+
+pag=read_html(url)
+
+n171 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p171 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p171l <- regmatches(p171, regexpr("\\$[0-9,.]+", p171))
+
+n171
+p171l
+
+# 172 Pollo Entero Fresco X Uni T7 (Peso Aproximado 3.4 Kg)
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pollo-entero-fresco-x-uni-t7-(peso-aproximado-34-kg)/_/A-00012787-00012787-200"
+
+pag=read_html(url)
+
+n172 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p172 = pag %>% html_nodes("#productInfoContainer > div > div.info_discount.info_productPrice > span:nth-child(3) > span")%>% html_text()
+
+p172l <- regmatches(p172, regexpr("\\$[0-9,.]+", p172))
+
+n172
+p172l
+
+
+# 173 Agua De Mesa Nestlé 500 Ml
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-de-mesa-nestle-500-ml/_/A-00082514-00082514-200"
+
+
+pag=read_html(url)
+
+n173 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p173 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p173l <- regmatches(p173, regexpr("\\$[0-9,.]+", p173))
+
+n173
+p173l
+
+# 174 Agua De Mesa Nestlé 2.25 L
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-agua-de-mesa-nestle-225-l/_/A-00475517-00475517-200"
+
+
+pag=read_html(url)
+
+n174 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p174 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p174l <- regmatches(p174, regexpr("\\$[0-9,.]+", p174))
+
+n174
+p174l
+
+# 175 Pan Lacteado Fargo 550 Grm
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pan-lacteado-fargo-550-grm/_/A-00558635-00558635-200"
+
+pag=read_html(url)
+
+n175 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p175 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p175l <- regmatches(p175, regexpr("\\$[0-9,.]+", p175))
+
+n175
+p175l
+
+# 176 Pan Blanco BIMBO Artesano 500 G
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-pan-blanco-bimbo-artesano-500-g/_/A-00557922-00557922-200"
+
+pag=read_html(url)
+
+n176 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p176 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p176l <- regmatches(p176, regexpr("\\$[0-9,.]+", p176))
+
+n176
+p176l
+
+# 177 Tomate Cherry X Kg
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-tomate-cherry--x-kg/_/A-00000567-00000567-200"
+
+pag=read_html(url)
+
+n177 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p177 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p177l <- regmatches(p177, regexpr("\\$[0-9,.]+", p177))
+
+n177
+p177l
+
+# 178 Fideos Tallarin N° 5 Matarazzo 500g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-tallarin-n-5-matarazzo-500g/_/A-00573920-00573920-200"
+
+pag=read_html(url)
+
+n178 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p178 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p178l <- regmatches(p178, regexpr("\\$[0-9,.]+", p178))
+
+n178
+p178l
+
+# 179 Fideos Tallarin N° 7 Terrabusi 500g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-tallarin-n-7-terrabusi-500g/_/A-00573939-00573939-200"
+
+pag=read_html(url)
+
+n179 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p179 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p179l <- regmatches(p179, regexpr("\\$[0-9,.]+", p179))
+
+n179
+p179l
+
+# 180 Fideos Penne Rigate N 45 3 Vegetales Matarazzo 500g
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-fideos-penne-rigate-n-45-3-vegetales-matarazzo-500g/_/A-00571985-00571985-200"
+
+pag=read_html(url)
+
+n180 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p180 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p180l <- regmatches(p180, regexpr("\\$[0-9,.]+", p180))
+
+n180
+p180l
+
+# 181 Arroz Largo Fino Dos Hnos Paq 500 Grm
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-arroz-largo-fino-dos-hnos-paq-500-grm/_/A-00516625-00516625-200"
+
+pag=read_html(url)
+
+n181 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p181 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p181l <- regmatches(p181, regexpr("\\$[0-9,.]+", p181))
+
+n181
+p181l
+
+# 182 Jugo BC La Campagnola Sabor Naranja 200 Ml
+
+
+
+
+url = "https://www.cotodigital3.com.ar/sitios/cdigi/producto/-jugo-bc-la-campagnola-sabor-naranja-200-ml/_/A-00222077-00222077-200"
+
+pag=read_html(url)
+
+n182 = pag %>% html_nodes("#productInfoContainer > div > h1")%>% html_text()
+
+p182 = pag %>% html_nodes("#atg_store_productMoreInfo > span")%>% html_text()
+
+p182l <- regmatches(p182, regexpr("\\$[0-9,.]+", p182))
+
+n182
+p182l
+
+
+
+
+
+# SIN DATOS
+
+# Crear una lista de todas las variables que siguen el patrón p seguido de un número y l al final
+p_list <- ls(pattern = "^p\\d+l$")
+
+# Iterar sobre cada variable y aplicar la lógica
+for (p_var in p_list) {
+  if (length(get(p_var)) == 0) {
+    assign(p_var, "sin datos", envir = .GlobalEnv)
+  }
+}
+
+# Ahora todas las variables que siguen ese patrón tendrán "sin datos" si están vacías
+
+
+
+
+
+
+# MATRIZ
+
+
+# Crear vectores vacíos para los nombres de los productos y los precios
+nombres_productos <- c()
+precios_productos <- c()
+
+# Agregar nombres de productos y precios de forma dinámica
+for (i in 1:10000) {  # Puedes ajustar el límite máximo según tus necesidades
+  # Verificar si las variables existen
+  if (exists(paste0("n", i)) && exists(paste0("p", i, "l"))) {
+    # Agregar el nombre del producto al vector de nombres
+    nombres_productos <- c(nombres_productos, get(paste0("n", i)))
+    
+    # Agregar el precio del producto al vector de precios
+    precios_productos <- c(precios_productos, get(paste0("p", i, "l")))
+  } else {
+    # Si alguna de las variables no existe, salir del ciclo
+    break
+  }
+}
+
+
+
+# Crear la matriz con los nombres de los productos y los precios
+matriz_productos <- cbind(nombres_productos, precios_productos)
+
+# Mostrar la matriz
+print(matriz_productos)
+
+
+
+# EXCEL
+
+# Instalar y cargar la librería writexl si no está instalada
+if (!requireNamespace("writexl", quietly = TRUE)) {
+  install.packages("writexl")
+}
+library(writexl)
+
+# Ruta completa hacia el archivo de Excel en la carpeta "Descargas"
+ruta_excel <- "C:/Users/CEU1/Downloads/matriz_productos.xlsx"
+
+df_productos <- as.data.frame(matriz_productos)
+
+# Guardar la matriz en un archivo de Excel en la carpeta "Descargas"
+write_xlsx(df_productos, path = ruta_excel)
+
+# Confirmar que se ha guardado el archivo de Excel
+print("Archivo Excel guardado correctamente en la carpeta 'Descargas'.")
+
+#
+
+
